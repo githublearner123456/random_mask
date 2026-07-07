@@ -1,0 +1,19 @@
+
+--lead-sequence SYWVRASGGGFFFLSRIFRRR --mask-positions 6,7,8,9 --net-charge 6 --hydrophobicity 0.2 --amphiphilicity-index 0.30 --helix-propensity 1.00 --num-samples 20
+
+Candidate summary:
+count                              20.000000
+unique_rate                         1.000000
+valid_peptide_rate                  1.000000
+unmasked_preserved_rate             1.000000
+avg_changed_positions               3.800000
+avg_novelty                         0.780879
+avg_nearest_neighbor_similarity     0.219121
+avg_net_charge                      6.010000
+avg_hydrophobicity                 -0.012381
+avg_amphiphilicity_index            0.295238
+avg_hemolysis_risk                  0.465905
+avg_toxicity_risk                   0.424762
+avg_helix_propensity                0.995714
+avg_turn_propensity                 0.843905
+avg_disorder_tendency              -0.202405
