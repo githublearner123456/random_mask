@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Training artifacts and large outputs
+outputs/checkpoints/
+outputs/**/*.pt
+outputs/**/*.pth
+outputs/**/*.ckpt
+outputs/training_log/
+outputs/mask_ratio_study/
+outputs/小测试/
+
+# Data artifacts that should stay local
+dataset/raw_data.xlsx
+
+# Misc
+*.log

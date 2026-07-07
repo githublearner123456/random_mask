@@ -1,0 +1,136 @@
+﻿ID,COMPLEXITY,NAME,N TERMINUS,SEQUENCE,C TERMINUS,SYNTHESIS TYPE,TARGET GROUP,TARGET OBJECT,Normalized Hydrophobicity,Net Charge,Isoelectric Point,Penetration Depth,Tilt Angle,Disordered Conformation Propensity,Linear Moment,Propensity to in vitro Aggregation,Angle Subtended by the Hydrophobic Residues,Amphiphilicity Index,Propensity to PPII coil,Length,Molecular Weight,Instability Index,Aromatic Ratio,KR Rich Motif Score,cluster_id_cdhit_0p8,split_80_10_10
+14,Monomer,Brevinin-2 related peptide B2RP   ,,GIWDTIKSMGKVFAGKILQNL,AMD,Ribosomal,Gram+    Gram-    Virus    Fungus    Mammalian Cell,Lipid Bilayer    Virus replication,-0.29,3,10.99,15,88,0.23,0.2,0.61,70,0.91,0.89,21,2319.79,2.8,0.0952,0.0476,403,test
+160,Monomer,Tritrpticin,,VRRFPWWWPFLRR,,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,0.79,4,12.57,15,92,-0.31,0.29,0.0,60,2.35,1.19,13,1902.28,139.58,0.3846,0.1538,678,test
+502,Monomer,Dominulin-A,,INWKKIAEVGGKILSSL,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-0.3,3,10.99,15,103,0.22,0.32,5.58,60,1.13,0.91,17,1856.24,13.25,0.0588,0.1176,523,test
+950,Monomer,Phylloseptin 12,,FLSLLPSIVSGAVSLAKKL,AMD,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-1.33,3,14.0,5,45,0.55,0.33,10.87,200,0.39,1.02,19,1943.4,16.34,0.0526,0.1053,466,test
+1015,Monomer,Ranatuerin-6,,FISAIASMLGKFL,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.68,1,9.86,8,49,0.68,0.44,14.67,230,0.28,0.94,13,1397.74,2.7,0.1538,0.0769,683,test
+1217,Monomer,Urechistachykinin-2,,AAGMGFFGAR,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.72,2,14.0,8,36,0.36,0.4,0.0,100,0.25,0.79,10,984.14,0.51,0.2,0.1,797,test
+1343,Monomer,Jellein-4,,TPFKISIH,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.2,2,14.0,13,127,0.18,0.36,0.0,100,0.64,1.18,8,942.13,18.85,0.125,0.125,800,test
+1465,Monomer,Peptide BmKn2,,FIGAIARLLSKIF,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-1.59,3,14.0,11,73,0.58,0.38,1.91,230,0.47,0.92,13,1448.81,-3.83,0.1538,0.0769,687,test
+1473,Monomer,Temporin-1DYa,,FIGPIISALASLFG,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.88,1,10.5,6,126,0.82,0.26,519.77,230,0.0,0.99,14,1405.7,9.29,0.1429,0.0,619,test
+1522,Monomer,Odorranain-V1,,GLLSGTSVRGSI,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.62,1,10.5,11,78,0.35,0.38,0.0,30,0.2,0.9,12,1146.31,-4.98,0.0,0.0833,770,test
+1526,Monomer,Nigrosin-OG13 ,,GLLSGILGAGKHIVCGLSGLR,,Ribosomal,Gram+    Gram-    Virus    Fungus    Mammalian Cell,Lipid Bilayer,-1.0,2,10.11,12,77,0.45,0.29,21.06,100,0.36,0.82,21,2021.45,32.62,0.0,0.0476,407,test
+1584,Monomer,"Mastoparan-1, Mastoparan I, MPI, MP-1",,IDWKKLLDAAKQIL,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell    Biofilm,Lipid Bilayer,-0.06,2,10.5,16,109,0.19,0.29,0.0,80,1.37,0.92,14,1655.01,33.89,0.0714,0.1429,624,test
+1590,Monomer,Pleurain-B1 antimicrobial peptide,,FLGGLLASLLGKI,,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-1.71,1,9.86,8,61,0.69,0.41,43.98,160,0.28,0.79,13,1301.64,5.66,0.0769,0.0769,691,test
+1655,Monomer,Antimicrobial ribonuclease,,DNGEAGRAAR,,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer    DNA / RNA,1.49,0,6.27,30,119,-0.22,0.44,0.0,70,0.62,0.84,10,1016.04,-13.57,0.0,0.1,803,test
+1666,Monomer,Agrocybin,,ANDPQCLYGNVAAKF,,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer    Virus Reverse Transcriptase,0.17,0,5.61,18,118,0.19,0.3,0.0,60,0.67,1.04,15,1610.8,18.67,0.1333,0.0667,592,test
+1682,Monomer,"Bombinin-like peptides 3, GH-1 peptide, Bombin H6",,ILGPILGLVSNALGGLL,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,,-1.78,1,14.0,11,89,0.79,0.29,134.06,200,0.0,0.87,17,1620.01,39.33,0.0,0.0,529,test
+1684,Monomer,Bombin GH-1L,,IIGPVLGLVGKPLESLLE,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,,-1.13,0,7.0,12,67,0.65,0.3,66.61,140,0.34,0.95,18,1847.27,17.22,0.0,0.0556,498,test
+1900,Monomer,Ishikawain-1,,AAGYPFGIKV,,Ribosomal,Gram+    Gram-    Fungus,,-0.75,1,9.79,9,65,0.37,0.3,0.0,100,0.87,0.99,10,1022.21,6.64,0.2,0.1,806,test
+1947,Monomer,VESP-VB1,,FMPIIGRLMSGSL,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.13,1,10.5,12,92,0.51,0.33,0.0,100,0.19,1.0,13,1421.78,76.83,0.0769,0.0769,695,test
+2122,Monomer,Eumenine mastoparan-AF,,INLLKIAKGIIKSL,AMD,Ribosomal,Gram+    Gram-    Parasite    Fungus    Mammalian Cell,Lipid Bilayer,-1.06,4,14.0,12,85,0.35,0.16,0.0,190,0.79,0.91,14,1523.97,-21.04,0.0,0.0714,629,test
+2123,Monomer,Eumenine mastoparan-AF1,,INLLKIAKGIIKSL,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.06,3,10.99,12,85,0.35,0.16,0.0,190,0.79,0.91,14,1523.97,-21.04,0.0,0.0714,629,test
+2145,Monomer,Astacidin 2 ,,RPRPNYRPRPIYRP,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,2.29,6,12.28,30,115,-0.83,0.5,0.0,30,1.6,1.46,14,1838.15,43.14,0.1429,0.0714,632,test
+2179,Monomer,Temporin-1PLa,,FLPLVGKILSGLI,AMD,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-1.85,2,14.0,11,95,0.74,0.33,54.66,200,0.28,0.95,13,1369.75,19.27,0.0769,0.0769,699,test
+2206,Monomer,Temporin-1Sc,,FLSHIAGFLSNLF,AMD,Ribosomal,Gram+    Gram-    Parasite    Fungus    Mammalian Cell,Lipid Bilayer,-1.34,1,10.5,13,84,0.66,0.29,136.74,200,0.11,0.95,13,1465.71,43.03,0.2308,0.0,703,test
+2207,Monomer,Temporin-1TGb,,AVDLAKIANKVLSSLF,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-1.01,2,10.74,14,106,0.49,0.31,82.98,200,0.46,0.97,16,1689.03,16.21,0.0625,0.0625,570,test
+2276,Monomer,"CPF-L2, Caerulein precursor fragment-related peptide R3/BM2",,GIGSALAKAAKLVAGIV,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.42,3,14.0,9,99,0.56,0.4,357.41,180,0.43,0.85,17,1538.89,-10.56,0.0,0.0588,533,test
+2294,Monomer,PFQa,,FLGALLGPLMNLLQ,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-1.42,1,10.5,10,51,0.68,0.29,14.6,200,0.09,0.9,14,1499.87,26.51,0.0714,0.0,635,test
+2300,Monomer,Ascaphin-8,,GFKDLLKGAAKALVKTVLF,AMD,Ribosomal,Gram+    Gram-    Virus    Fungus    Mammalian Cell,Lipid Bilayer    Virus replication,-0.74,4,11.16,12,113,0.31,0.24,0.0,120,0.77,0.86,19,2019.5,-13.36,0.1053,0.0526,470,test
+2302,Monomer,Ascaphin-8 free acid form,,GFKDLLKGAAKALVKTVLF,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.74,3,10.7,12,113,0.31,0.24,3.88,120,0.77,0.86,19,2019.5,-13.36,0.1053,0.0526,470,test
+2332,Monomer,Ponericin-G6,,GLVDVLGKVGGLIKKLLP,AMD,Ribosomal,Gram+    Gram-    Insect    Fungus    Mammalian Cell,Lipid Bilayer,-0.98,3,10.99,14,89,0.43,0.21,2.1,160,0.61,0.86,18,1819.3,-4.93,0.0,0.1111,501,test
+2429,Monomer,"temporin-1Ob, Preprotemporin-1Ob1",,FLPLIGKILGTIL,AMD,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-1.88,2,14.0,12,97,0.75,0.34,197.73,200,0.28,0.93,13,1397.81,34.08,0.0769,0.0769,708,test
+2787,Monomer,Mastoparan MP,,INWLKLGKKMMSAL,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.3,4,14.0,14,82,0.12,0.31,0.0,80,1.28,0.91,14,1633.09,45.11,0.0714,0.1429,640,test
+2796,Monomer,Mastoparan MP-9,,INWLKLGKKMMSAL,,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.3,3,10.99,14,82,0.12,0.31,0.0,80,1.28,0.91,14,1633.09,45.11,0.0714,0.1429,640,test
+2990,Monomer,Fallaxidin 4.1,,GLLSFLPKVIGVIGHLIHPPS,,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.05,1,10.11,12,74,0.52,0.22,196.91,90,0.31,1.07,21,2194.69,37.5,0.0476,0.0476,413,test
+3105,Monomer,Temporin-1Vc,,FLPLVTMLLGKLF,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.85,2,14.0,11,75,0.74,0.35,253.92,200,0.28,0.96,13,1491.94,4.45,0.1538,0.0769,711,test
+3225,Monomer,"Antimicrobial peptide 1, Cn-AMP1",,SVAGRAQGM,,Ribosomal,Gram+    Gram-    Virus    Mammalian Cell,Lipid Bilayer,-0.01,1,10.5,13,53,0.13,0.4,0.0,160,0.41,0.88,9,876.0,8.89,0.0,0.1111,809,test
+3240,Monomer,Rondonin,,IIIQYEGHKH,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.55,0,7.82,17,4,0.07,0.52,0.0,30,1.41,0.93,10,1237.42,17.6,0.1,0.1,812,test
+3348,Monomer,"Dybowskin-2CDYa, Chensinin-1",,SAVGRHGRRFGLRKHRKH,,Ribosomal,Gram+    Gram-    Cancer    Mammalian Cell,Lipid Bilayer,1.63,7,12.71,19,29,-0.65,0.31,0.0,40,1.33,0.91,18,2155.51,52.19,0.0556,0.1111,505,test
+3349,Monomer,Frenatin-1,,GLLDALSGILGL,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.65,0,5.7,13,106,0.84,0.39,13.15,210,0.0,0.78,12,1141.37,18.14,0.0,0.0,773,test
+3387,Monomer,Temporin-Ra,,FLKPLFNAALKLLP,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.98,3,14.0,14,91,0.4,0.23,1.08,230,0.52,1.07,14,1585.01,-0.54,0.1429,0.0714,645,test
+3389,Monomer,Myxinidin,,GIHDILKYGKPS,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.52,1,9.66,16,67,0.0,0.4,0.0,70,1.15,1.01,12,1327.55,16.97,0.0833,0.0833,776,test
+3473,Monomer,Kassorin-M,,FLEGLLNTVTGLL,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,,-1.29,0,6.11,13,103,0.72,0.35,103.04,170,0.1,0.82,13,1389.65,-10.36,0.0769,0.0,718,test
+3477,Monomer,"Amphipathic peptide CT1, VsCT1",,FLKGIIDTVSNWL,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.76,1,9.86,14,87,0.48,0.26,2.41,130,0.82,0.95,13,1505.78,-20.41,0.1538,0.0769,721,test
+3483,Monomer,Temporin-CPa,,IPPFIKKVLTTVF,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-1.11,3,14.0,12,108,0.43,0.35,474.83,160,0.56,1.16,13,1502.9,23.58,0.1538,0.1538,724,test
+3491,Monomer,Pantinin-3,,FLSTIWNGIKSLL,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-0.94,2,14.0,13,86,0.45,0.37,9.81,140,0.82,0.96,13,1491.79,-5.9,0.1538,0.0769,727,test
+3561,Monomer,"Temporin-HN1, Tiannanensin",,AILTTLANWARKFL,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell    Protista,Lipid Bilayer,-0.71,3,14.0,12,70,0.32,0.48,100.45,170,0.93,0.95,14,1617.95,4.9,0.1429,0.1429,651,test
+3599,Monomer,Amphipathic peptide CT1,,GFWGSLWEGVKSVV,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-0.51,1,10.11,12,105,0.4,0.34,28.55,100,1.34,0.89,14,1550.78,16.74,0.2143,0.0714,654,test
+3616,Monomer,Signiferin-2.1,,IIGHLIKTALGMLGL,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.56,2,14.0,11,95,0.66,0.36,8.25,200,0.34,0.81,15,1549.98,3.67,0.0,0.0667,597,test
+3619,Monomer,Riparin-2.1,,IIEKLVNTALGLLSGL,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.3,1,10.12,12,96,0.64,0.39,71.6,200,0.31,0.86,16,1654.02,26.22,0.0,0.0625,574,test
+3650,Monomer,"Andersonin-11 peptide, Andersonin-N1, Antixoidant peptide",,ENMFNIKSSVESDSFWG,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.57,-2,3.71,25,165,0.18,0.25,0.0,40,0.77,1.01,17,1977.13,58.15,0.1765,0.0588,537,test
+3651,Monomer,"Andersonin-2 peptide, Andersonin-Q1",,EMLKKKKEVKMERKT,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,1.82,4,10.68,30,95,-0.59,0.26,0.0,50,1.89,0.9,15,1906.38,23.49,0.0,0.2667,600,test
+3732,Monomer,Andersonin-X1,,GLFSKFAGKGIVNFLIEGVE,,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-0.73,0,6.42,14,71,0.47,0.2,528.65,60,0.49,0.84,20,2125.5,6.97,0.15,0.05,441,test
+3738,Monomer,"Andersonin-6 antimicrobial peptide, Andersonin-S1",,DANVENGEDAEDLTDKFIGLMG,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.58,-6,3.14,22,156,0.34,0.3,63.79,50,0.34,0.85,22,2353.5,12.94,0.0455,0.0455,373,test
+3743,Monomer,"Antixoidant peptide, Macrotympanain-A1",,FLPGLECVW,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.19,-1,3.22,13,95,0.72,0.34,0.0,100,0.91,1.03,9,1063.28,70.73,0.2222,0.0,815,test
+3747,Monomer,Tiannanin-A1,,LLPPWLRPRNG,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.65,2,12.1,17,52,-0.14,0.41,0.0,70,1.08,1.23,11,1318.59,78.43,0.0909,0.0909,788,test
+3748,Monomer,"Antixoidant peptide, Wuchuanin-A1",,APDRPRKFCGILG,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.38,2,10.16,18,163,-0.03,0.52,20.71,70,0.66,1.09,13,1429.7,29.75,0.0769,0.1538,730,test
+3755,Monomer,Astacidin 1,,FKVQNQHGQVVKIFHH,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.57,2,10.69,30,17,-0.06,0.33,0.0,70,0.96,0.97,16,1946.24,-28.34,0.125,0.0625,577,test
+3764,Monomer,Magainin-B1,,GKFLHSAGKFGKAFLGEVMIG,,Ribosomal,Gram+    Gram-,Lipid Bilayer,-0.43,2,10.44,13,104,0.28,0.25,3.47,70,0.65,0.82,21,2194.62,-6.2,0.1429,0.0476,416,test
+3833,Monomer,"Temporin-LTf, Temporin-LT2",,FLPIALKALGSIFPKIL,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.51,3,14.0,12,82,0.59,0.3,0.0,200,0.43,1.05,17,1841.35,33.41,0.1176,0.0588,542,test
+3885,Monomer,"Antimicrobial peptide 2, AamAP2",,FPFSLIPHAIGGLISAIK,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-1.23,2,14.0,11,92,0.57,0.25,40.13,120,0.28,1.06,18,1881.29,31.38,0.1111,0.0556,508,test
+3911,Monomer,Dahlein 1.2,,GLFDIIKNIFSGL,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.09,1,10.11,14,92,0.58,0.3,56.45,190,0.28,0.89,13,1436.71,45.99,0.1538,0.0769,733,test
+3926,Monomer,Rothein 2.1,,AGGLDDLLEPVLNSADNLVHGL,,Ribosomal,Gram+    Gram-,,-0.32,-4,3.37,16,93,0.52,0.2,0.0,160,0.12,0.92,22,2232.48,24.09,0.0,0.0,377,test
+3935,Monomer,Ctriporin,,FLWGLIPGAISAVTSLIKK,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.16,3,14.0,2,16,0.5,0.31,35.0,180,0.75,0.98,19,2014.48,1.56,0.1053,0.1053,473,test
+4080,Monomer,Dynastin-5,,GLISNLGI,,Ribosomal,Gram+    Gram-,,-1.44,0,3.5,12,106,0.69,0.44,2.32,150,0.0,0.84,8,785.94,-1.86,0.0,0.0,818,test
+4113,Monomer,Parkerin,,GWANTLKNVAGGLCKITGAA,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.37,2,9.94,13,106,0.25,0.31,0.0,60,0.71,0.86,20,1945.27,-6.9,0.05,0.05,446,test
+4133,Monomer,"Piscidin-2, Pis2",,FLHHIVGLIHHGLSLFGDRAD,,Ribosomal,Gram+    Gram-    Mammalian Cell    Protista,Lipid Bilayer,-0.45,-1,6.51,14,76,0.43,0.25,145.06,120,0.39,0.9,21,2354.7,15.67,0.0952,0.0476,420,test
+4175,Monomer,Cathelicidin PAM2,,RPWAGNGSVHRYTVLSPRLKTQ,,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,0.86,4,11.85,18,90,-0.21,0.27,0.0,30,1.17,1.08,22,2523.88,1.44,0.0909,0.0455,381,test
+4196,Monomer,"Tilapia piscidin 1, TP1",,FDWDSVLKGVEGFVRGYF,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.09,0,6.32,15,100,0.33,0.21,1.11,60,1.08,0.9,18,2121.38,8.13,0.2778,0.0556,512,test
+4239,Monomer,Peroniin-1.1b,,SEEEKRQPWLPFG,AMD,Ribosomal,Gram+    Gram-,,1.62,0,6.51,21,157,-0.18,0.5,0.0,30,1.39,1.08,13,1602.77,165.82,0.1538,0.1538,737,test
+4454,Monomer,"Substance P, SP",,RPKPQQFFGLM,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,0.7,3,14.0,18,166,-0.16,0.49,148.54,70,0.78,1.13,11,1348.63,47.91,0.1818,0.0909,791,test
+4455,Monomer,Neurokinin A,,HKTDSFVGLM,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.02,1,9.86,16,160,0.25,0.51,90.23,70,0.51,0.95,10,1134.32,43.45,0.1,0.1,821,test
+4689,Monomer,"VP4a protein, EpVP4a",,LSPAVMASLA,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.59,1,14.0,5,137,0.73,0.38,44.47,100,0.0,1.1,10,959.17,84.54,0.0,0.0,824,test
+5135,Monomer,Tritrpticin -AMD,,VRRFPWWWPFLRR,AMD,Ribosomal,Gram+    Gram-    Cancer    Mammalian Cell,Lipid Bilayer    DNA / RNA,0.79,5,14.0,15,92,-0.31,0.29,0.0,60,2.35,1.19,13,1902.28,139.58,0.3846,0.1538,678,test
+5354,Monomer,"Phenol-soluble modulin alpha 4 peptide, PSMalpha4",,MAIVGTIIKIIKAIIDIFAK,,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-1.7,2,10.4,11,71,0.67,0.19,728.37,220,0.55,0.94,20,2171.8,-9.8,0.05,0.05,449,test
+5394,Monomer,Antimicrobial protein AN5-2,,FCKSLPLPLSVK,,Ribosomal,Gram+    Gram-,Lipid Bilayer,-0.69,2,9.73,14,91,0.29,0.23,0.0,90,0.61,1.2,12,1331.68,38.87,0.0833,0.0833,779,test
+5425,Monomer,Balteatide,,LRPAILVRIK,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.81,4,14.0,14,94,0.19,0.33,0.0,100,0.86,1.06,10,1178.53,77.55,0.0,0.1,827,test
+5442,Monomer,Frenatin 2D,,DLLGTLGNLPLPFI,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,,-1.04,0,5.7,14,99,0.64,0.17,14.72,100,0.0,1.01,14,1482.78,38.43,0.0714,0.0,658,test
+5545,Monomer,"Pepsinogen A-derived antimicrobial peptide, bPaAP",,GVVKVSRLKGESLRARL,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.08,4,11.88,24,143,-0.02,0.25,0.0,40,0.94,0.91,17,1868.26,22.29,0.0,0.0588,549,test
+5650,Monomer,Polybine-2,,SVDMVMKGLKIWPL,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,,-0.66,2,10.69,14,106,0.38,0.22,0.0,80,1.02,1.02,14,1617.04,-19.64,0.0714,0.0714,661,test
+5672,Monomer,B. subtilis produced AMP,,NRWCFAGDD,,Ribosomal,Gram-,Lipid Bilayer,1.02,-1,3.73,17,75,0.04,0.53,3.33,50,1.04,0.97,9,1083.14,72.53,0.2222,0.1111,830,test
+5682,Monomer,"Temporin-1GY, Temporin-1N",,VIPIVSGLLSSLL,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-2.17,1,10.5,10,80,0.91,0.26,153.2,200,0.0,1.05,13,1310.64,15.3,0.0,0.0,742,test
+5722,Monomer,Temporin-1RNb,,FLPLKKLRFGLL,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-0.86,4,14.0,14,91,0.26,0.36,0.0,100,0.82,0.95,12,1444.87,27.12,0.1667,0.1667,782,test
+5799,Monomer,Temporin-PTa,,FFGSVLKLIPKIL,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-1.51,3,14.0,12,80,0.55,0.36,2.4,200,0.56,1.0,13,1474.89,2.24,0.1538,0.0769,745,test
+6463,Monomer,Hylain 2,,GILDPIKAFAKAAG,AMD,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-0.65,2,10.73,14,92,0.37,0.29,0.0,150,0.52,0.94,14,1371.64,10.91,0.0714,0.0714,664,test
+6706,Monomer,Chensinin-1ZHa,,LALKSGGWLRLFGLKDKKH,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.32,5,11.75,15,47,-0.07,0.33,0.0,40,1.34,0.85,19,2167.63,25.69,0.1053,0.1053,476,test
+6810,Monomer,Myxinidin AMD,,GIHDILKYGKPS,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,0.52,2,10.27,16,67,0.0,0.4,0.0,70,1.15,1.01,12,1327.55,16.97,0.0833,0.0833,776,test
+7178,Monomer,Formaecin-1,,GRPNPVNNKPTPHPRL,,Ribosomal,Gram+    Gram-,Lipid Bilayer,1.73,3,12.12,30,81,-0.48,0.35,0.0,30,0.63,1.33,16,1794.05,35.22,0.0,0.0625,580,test
+7384,Monomer,Calcitermin,,VAIALKAAHYHTHKE,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.21,1,9.64,16,9,0.11,0.5,0.0,40,1.2,0.96,15,1688.95,46.29,0.0667,0.0667,604,test
+7736,Monomer,"L-Phenylseptin, L-Phes",,FFFDTLKNLAGKVIGALT,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-0.84,2,10.69,13,103,0.45,0.32,61.46,180,0.41,0.89,18,1955.33,-10.92,0.1667,0.0556,515,test
+8032,Monomer,Taipehensin-1TP1,,TLIWEFYHQILDEYNKENKG,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,,1.03,-2,4.52,19,51,0.02,0.35,2.89,40,1.54,0.93,20,2540.81,61.04,0.2,0.05,453,test
+8062,Monomer,Chensinin-1CEb,,LALERRSGWLRLFGLKPRRKH,,Ribosomal,Gram+    Gram-    Cancer    Mammalian Cell,Lipid Bilayer,0.83,6,12.3,18,66,-0.3,0.3,0.0,30,1.39,0.95,21,2590.12,94.7,0.0952,0.1429,425,test
+8336,Monomer,Pxt-1,,IRPIPFIPRGGKT,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,,0.22,4,14.0,15,64,-0.06,0.37,0.0,40,0.66,1.18,13,1451.78,25.06,0.0769,0.0769,749,test
+8338,Monomer,Pxt-4,,LKGASKLIPHLLPSRQQ,,Ribosomal,Gram+    Gram-    Mammalian Cell,,0.36,3,11.57,15,72,-0.05,0.31,0.0,80,0.81,1.08,17,1886.27,44.39,0.0,0.0588,553,test
+8339,Monomer,Pxt-5,,FIGALLGPLLNLLK,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.58,2,14.0,10,50,0.66,0.29,29.59,200,0.26,0.9,14,1481.88,-2.84,0.0714,0.0714,667,test
+8448,Monomer,Feleucin-BV2,,FLGLIGSLL,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-2.32,1,10.5,9,72,0.96,0.42,115.52,210,0.0,0.8,9,932.17,8.89,0.1111,0.0,833,test
+8610,Monomer,"Cathelicidin Cl, dCATH",,KRFWQLVPLAIKIYRAWKRR,,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,0.53,7,12.15,14,86,-0.27,0.36,0.0,40,2.05,1.04,20,2629.24,63.42,0.2,0.15,457,test
+8893,Monomer,HYL,,GIMSSLMKKLAAHIAK,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-0.56,4,14.0,13,75,0.23,0.24,0.0,160,0.78,0.94,16,1699.15,60.42,0.0,0.125,583,test
+8927,Monomer,Parapolybia Mastoparan,,INWKKMAATALKMI,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.37,4,14.0,15,110,0.14,0.41,0.0,80,1.28,0.95,14,1619.06,51.2,0.0714,0.1429,672,test
+9125,Monomer,"Periplanetasin-2, ISGCock_Contig13_4610-1",,YPCKLNLKLGKVPFH,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.16,3,10.07,16,101,-0.01,0.16,0.0,80,1.17,1.1,15,1757.17,9.91,0.1333,0.0667,607,test
+9362,Monomer,"Cruzioseptin-1, CZS-1 ",,GFLDIVKGVGKVALGAVSKLF,AMD,Ribosomal,Gram+    Gram-    Parasite    Fungus    Mammalian Cell,Lipid Bilayer,-1.16,3,10.99,11,100,0.5,0.22,10.95,160,0.52,0.85,21,2118.59,-20.15,0.0952,0.0476,428,test
+9491,Monomer,Lacrain,,RYPAVGYT,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.48,1,9.35,13,135,-0.03,0.54,0.0,50,1.57,1.12,8,926.04,6.99,0.25,0.125,836,test
+9591,Monomer,Smp13,,ILQDIWNGIKNLF,AMD,Ribosomal,Gram+    Gram-    Fungus,,-0.36,1,10.12,14,87,0.35,0.31,1.21,140,0.91,0.92,13,1573.85,48.81,0.1538,0.0769,752,test
+9755,Monomer,Trichoplaxin,,FFGRLKSVWSAVKHGWKAAKSR,,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,0.44,6,12.19,18,71,-0.17,0.28,5.82,80,1.59,0.96,22,2547.01,14.03,0.1818,0.0455,386,test
+10167,Monomer,Crinicepsin-1,,VGVGGGFGR,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.52,2,14.0,9,25,0.29,0.5,0.0,100,0.27,0.67,9,804.9,17.44,0.1111,0.1111,839,test
+10210,Monomer,Temporin-HB1,,FLPLLAGLAAKWF,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.49,2,14.0,7,56,0.63,0.36,8.45,160,0.82,0.96,13,1446.8,24.05,0.2308,0.0769,755,test
+10221,Monomer,Odorranaopin-MS2 antioxidant peptide,,DNVYSRPPQRFGQNVIS,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,,1.02,1,9.86,21,145,-0.13,0.33,0.0,30,0.73,1.16,17,1977.17,50.29,0.1176,0.0588,556,test
+10224,Monomer,Nigroain-C-MS1,,FKTWKNRPILSSCSGIIKG,,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,0.18,4,10.94,14,104,-0.03,0.42,0.0,40,1.07,1.05,19,2135.56,27.82,0.1053,0.0526,482,test
+10586,Monomer,Temporin-ITa,,FLGAIAQALTSLLGKL,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-1.37,2,14.0,9,59,0.6,0.3,9.82,190,0.31,0.86,16,1615.98,-6.54,0.0625,0.0625,586,test
+10591,Monomer,"As Cathelicidin 5, As-CATH5",,TRRKFWKKVLNGALKIAPFLLG,,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-0.05,6,12.19,14,109,-0.02,0.33,0.0,70,1.21,0.95,22,2557.17,30.82,0.1364,0.1364,389,test
+11223,Monomer,Spiniferin,,ILGEIWKGIKDIL,AMD,Ribosomal,Gram+    Gram-    Cancer    Mammalian Cell,Lipid Bilayer,-0.7,1,9.94,14,84,0.46,0.39,0.0,140,1.2,0.84,13,1497.84,28.28,0.0769,0.0769,760,test
+11524,Monomer,Plasticin-TR,,GLVSGLLNSVTGLLGNLAGGGL,,Ribosomal,Gram+    Gram-    Fungus,,-1.12,0,3.5,12,87,0.59,0.26,29.85,90,0.0,0.77,22,1982.31,9.19,0.0,0.0,393,test
+11762,Monomer,"Of Moronecidin, Rbmoro",,FFHHIFNGLVGVGKTIHRLI,,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-0.73,2,11.38,13,91,0.37,0.24,20.31,120,0.52,0.9,20,2305.76,17.39,0.15,0.05,460,test
+12136,Monomer,"BHV12L-Bombinin (104-121), Bombinin HL",,LLGPVLGLVSNVLGGLL,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.86,1,14.0,10,87,0.82,0.31,348.06,200,0.0,0.86,17,1634.04,28.0,0.0,0.0,561,test
+12172,Monomer,"Bombolitin, Bi-bombolitin",,LNLKKILGKIGVMLSHLN,,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-0.59,3,10.99,15,85,0.26,0.26,15.16,140,0.69,0.88,18,1991.51,1.28,0.0,0.1111,520,test
+12173,Monomer,Periplanetasin-2,,YPCKLNLKLGKVPFH,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer    DNA / RNA,0.16,4,10.55,16,101,-0.01,0.16,0.0,80,1.17,1.1,15,1757.17,9.91,0.1333,0.0667,607,test
+12255,Monomer,"Antimicrobial peptide 1, Cn-AMP1",,SVAGRAQGM,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-0.01,2,14.0,13,53,0.13,0.4,0.0,160,0.41,0.88,9,876.0,8.89,0.0,0.1111,809,test
+12307,Monomer,"ChBac7.5Nα, Bac7.5 protein (102-123)",,RRLRPRRPRLPRPRPRPRPRPR,,Ribosomal,Gram+    Gram-    Mammalian Cell,Ribosome,2.69,12,13.14,30,42,-1.14,0.36,0.0,20,1.34,1.43,22,2895.52,112.99,0.0,0.0909,396,test
+13350,Monomer,Temporin-1SPa,,FLSAITSILGKFF,AMD,Ribosomal,Gram+    Gram-    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-1.55,2,14.0,8,48,0.65,0.38,39.03,200,0.28,0.96,13,1443.75,17.52,0.2308,0.0769,763,test
+14316,Monomer,Phyloseptin-SP1,,FLSLIPHVISAIPHVVNALSNL,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.3,1,10.5,12,82,0.65,0.2,10.35,210,0.13,1.11,22,2354.82,6.93,0.0455,0.0,399,test
+15000,Monomer,Somuncurin-1,,FIIWPLRYRK,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,0.11,4,12.13,14,5,-0.09,0.49,0.0,70,2.06,1.12,10,1391.73,3.81,0.3,0.2,842,test
+16143,Monomer,Temporin-SHe,,FLPALAGIAGLLGKIF,AMD,Ribosomal,Gram+    Gram-    Parasite    Cancer    Fungus    Mammalian Cell,Lipid Bilayer,-1.78,2,14.0,7,60,0.73,0.34,14.64,210,0.23,0.88,16,1601.01,17.53,0.125,0.0625,589,test
+16334,Monomer,PsPSAPL-1,,YLPKVLHQTPGHLKP,,Ribosomal,Gram+    Gram-    Parasite    Mammalian Cell,Lipid Bilayer,0.62,2,10.19,24,29,-0.08,0.34,0.0,70,1.1,1.17,15,1728.07,5.83,0.0667,0.0667,612,test
+16936,Monomer,Peptide BmKn2,,FIGAIARLLSKIF,,Ribosomal,Gram+    Gram-    Cancer    Mammalian Cell,Lipid Bilayer,-1.59,2,11.38,11,73,0.58,0.38,2.12,230,0.47,0.92,13,1448.81,-3.83,0.1538,0.0769,687,test
+17518,Monomer,BmKn1,,FIGAVAGLLSKIF,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,-1.88,2,14.0,7,49,0.75,0.48,28.29,230,0.28,0.88,13,1335.65,-3.83,0.1538,0.0769,766,test
+18347,Monomer,"Peptide 73-L, 73L",,RLWDIVRRWVGWLGPLGVRG,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-0.05,4,12.57,14,90,0.11,0.23,8.56,50,1.53,0.93,20,2391.85,73.98,0.15,0.1,463,test
+18682,Monomer,Allomyrinasin,,AAVTRRILCWFA,AMD,Ribosomal,Gram+    Gram-    Fungus    Mammalian Cell,Lipid Bilayer,-1.05,3,12.1,12,72,0.4,0.5,494.49,100,0.99,1.0,12,1406.71,85.61,0.1667,0.1667,785,test
+19131,Monomer,Temporin-PTa,,FFGSVLKLIPKIL,,Ribosomal,Gram+    Gram-    Mammalian Cell    Biofilm,Lipid Bilayer,-1.51,2,10.69,12,80,0.55,0.36,2.59,200,0.56,1.0,13,1474.89,2.24,0.1538,0.0769,745,test
+20099,Monomer,Hylin-Pul1,,FLGALIPAITGLIGGLINR,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.46,2,14.0,6,44,0.64,0.34,44.5,160,0.13,0.89,19,1909.35,15.65,0.0526,0.0526,489,test
+20107,Monomer,Hylin-Pul4,,FFGALIPAVAGAIGGFFRK,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,-1.25,3,14.0,4,20,0.52,0.38,10.7,180,0.32,0.9,19,1939.33,15.65,0.2105,0.1053,492,test
+20108,Monomer,Prasin b-Pul,,GALEIFKKYRLPKCF,AMD,Ribosomal,Gram+    Gram-,Lipid Bilayer,0.07,4,10.56,15,74,0.02,0.36,0.0,40,1.32,1.0,15,1813.23,8.06,0.2,0.1333,615,test
+20691,Monomer,"Tilapia piscidin 1, TP1",,FDWDSVLKGVEGFVRGYF,,Ribosomal,Gram+    Gram-    Mammalian Cell,,-0.09,-1,4.18,15,100,0.33,0.21,1.11,60,1.08,0.9,18,2121.38,8.13,0.2778,0.0556,512,test
+21185,Monomer,Bacteriocin LFX01,,ITGGPAVVHQA,,Ribosomal,Gram+    Gram-    Biofilm,Lipid Bilayer    DNA / RNA,-0.61,0,7.69,7,51,0.43,0.41,0.0,70,0.25,0.99,11,1049.19,30.1,0.0,0.0,794,test
+21188,Monomer,Bacteriocin Plantaricin SLG1,,YGNGVFSVIK,,Ribosomal,Gram+    Gram-    Fungus,Lipid Bilayer,-0.54,1,9.48,13,103,0.31,0.52,455.12,70,0.87,0.92,10,1083.25,-31.5,0.2,0.1,845,test
+22159,Monomer,Hylin PL,,FLGLIPALAGAIGNLIK,AMD,Ribosomal,Gram+    Gram-    Cancer    Mammalian Cell,Lipid Bilayer,-1.57,2,14.0,7,50,0.67,0.29,4.53,240,0.22,0.89,17,1681.09,4.06,0.0588,0.0588,564,test
+22437,Monomer,PDP+3G+Temporin-SHf+3R,,SYWVRASGGGFFFLSRIFRRR,AMD,Ribosomal,Gram+    Gram-    Mammalian Cell,Lipid Bilayer,0.13,6,12.7,13,80,-0.04,0.38,237.21,60,1.15,0.96,21,2565.97,76.02,0.2857,0.1429,433,test

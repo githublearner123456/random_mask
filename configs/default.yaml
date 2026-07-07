@@ -1,0 +1,71 @@
+seed: 42
+
+paths:
+  train_csv: dataset/train.csv
+  val_csv: dataset/val.csv
+  test_csv: dataset/test.csv
+  raw_xlsx: dataset/raw_data.xlsx
+  output_dir: outputs
+  checkpoint_dir: outputs/checkpoints
+
+data:
+  min_length: 8
+  max_length: 40
+  allowed_aas: ACDEFGHIKLMNPQRSTVWY
+  random_mask_ratio_min: 0.10
+  random_mask_ratio_max: 0.25
+  mask_strategies:
+    - random
+  descriptor_columns:
+    - Normalized Hydrophobicity
+    - Net Charge
+    - Isoelectric Point
+    - Penetration Depth
+    - Tilt Angle
+    - Disordered Conformation Propensity
+    - Linear Moment
+    - Propensity to in vitro Aggregation
+    - Angle Subtended by the Hydrophobic Residues
+    - Amphiphilicity Index
+    - Propensity to PPII coil
+    - Length
+    - Molecular Weight
+    - Instability Index
+    - Aromatic Ratio
+    - KR Rich Motif Score
+
+model:
+  d_model: 256
+  nhead: 8
+  num_encoder_layers: 4
+  num_decoder_layers: 4
+  dim_feedforward: 512
+  dropout: 0.1
+  latent_dim: 64
+  descriptor_hidden_dim: 128
+  max_seq_len: 48
+
+train:
+  batch_size: 64
+  num_workers: 2
+  epochs: 40
+  lr: 0.00015
+  weight_decay: 0.00001
+  kl_weight: 0.05
+  grad_clip: 1.0
+  label_smoothing: 0.02
+  masked_loss_weight: 4.0
+  early_stop_patience: 8
+  lr_patience: 2
+  lr_decay_factor: 0.5
+  min_lr: 0.00001
+  use_amp: true
+  pin_memory: true
+  persistent_workers: true
+  greedy_eval_batches: 2
+  device: cuda
+
+generation:
+  top_k: 8
+  temperature: 1.0
+  num_return_sequences: 16
