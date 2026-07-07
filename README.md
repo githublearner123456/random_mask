@@ -15,11 +15,7 @@
 - `Descriptor Conditioning` 将机制描述符映射为条件向量，与序列表示共同参与编码和解码
 - `Transformer Decoder` 在潜变量与条件约束下恢复原始序列，并生成局部优化候选
 
-本项目当前固定采用：
 
-- `random mask only`
-- `conditional VAE-seq2seq`
-- `no negative-sample training`
 
 ## 训练目标
 
@@ -129,20 +125,7 @@ python scripts/run_mask_ratio_study.py
 这说明对当前数据规模与任务设定而言，中低强度随机遮盖更有利于稳定学习 AMP 的序列上下文与条件优化规律。
 
 ## 注意事项
-
-- 本仓库默认不上传模型权重与大体积中间输出
 - 训练与生成阶段均要求输入序列仅包含标准 20 种氨基酸
-- 若使用在线预测器（如 AMP Scanner），建议进一步过滤长度与 FASTA 编码格式
 
-## 适用场景
 
-本项目适用于：
 
-- 抗革兰氏阴性菌 AMP 的 lead peptide 局部优化
-- 条件约束下的候选肽生成
-- 基于 random mask 的序列重构与可控生成实验
-- 课程设计、毕业设计或小规模科研原型验证
-
-## 致谢
-
-本项目围绕抗菌肽生成与机制约束优化任务构建，适合作为 `conditional VAE-seq2seq + Transformer` 在生物序列设计中的一个可复现实验框架。
